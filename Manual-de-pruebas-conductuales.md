@@ -24,6 +24,11 @@
 | 7| En la sesión de estímulo condicionado colocar el bebedero con EtOH al 20% en el compartimento (blanco). |
 
 
+
+ | Number | Rider        | Time
+ | 1      | Bullet Bob   | 56:07
+ | 2      | Clumsy Colin | DNF 
+ | 3      | Swift Susan  | 55:13
 Nota: Siempre limpiar las cajas de PP antes y después de cada sesión
 
 
