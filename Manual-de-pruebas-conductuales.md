@@ -14,7 +14,7 @@
 
 ## Procedimiento
 
- | Pasos | Instrucción | Checklist
+ | Pasos | Instrucción | Checklist |
  | 1 | Limpiar las cajas de PP y la superficie de trabajo con EtOH al 70%. |
  | 2 | Colocar el piso rugoso en el compartimento de no preferencia. |
  | 3 | Colocar la iluminación adecuada en el cuarto de pruebas. |
