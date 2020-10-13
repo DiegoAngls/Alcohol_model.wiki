@@ -23,14 +23,6 @@
 | 5 | En sesión pre-test y prueba, colocar beberos vacios en medio de los compartimentos (negro y blanco) a 15 cm de altura. |
 | 6 | En la sesión de estímulo no condicionado colocar el bebedero con agua en el compartimento (negro). |
 | 7 | En la sesión de estímulo condicionado colocar el bebedero con EtOH al 20% en el compartimento (blanco). |
-
-
-| Pasos | Instrucción | Checklist |
-| --- | --- | --------- |
-| Some data | | Cell 3 |
-| data | Some long data here | more data |
-
-
  
 Nota: Siempre limpiar las cajas de PP antes y después de cada sesión
 
