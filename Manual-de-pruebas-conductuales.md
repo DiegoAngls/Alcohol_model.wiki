@@ -23,7 +23,10 @@
  | 6 | En la sesión de estímulo no condicionado colocar el bebedero con agua en el compartimento (negro). |
  | 7 | En la sesión de estímulo condicionado colocar el bebedero con EtOH al 20% en el compartimento (blanco). |
 
-
+| Header 1 | Header 2 | Header 3 |
+| --- | --- | --------- |
+| Some data | | Cell 3 |
+| data | Some long data here | more data | 
 
  
 Nota: Siempre limpiar las cajas de PP antes y después de cada sesión
