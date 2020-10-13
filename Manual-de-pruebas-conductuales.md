@@ -1,9 +1,7 @@
 #  Conditioned place preference (CPP)
-
 ---
 
 ## Materials
-
 
 * Cajas de preferencia
 * Piso rugoso
@@ -11,8 +9,8 @@
 * Botellas de condicionamiento
 * Lamparas con iluminación roja
 * Sanitas
-
-EtOH al 70% y EtOH al 20%
+*EtOH al 70% 
+*EtOH al 20%
 
 
 ## Procedimiento
@@ -20,14 +18,12 @@ EtOH al 70% y EtOH al 20%
 ### References
 
 #  Novel Object Recognition (NOR)
-
 ---
 
 ## Materials
 ### References
 
 #  Elevated plus maze (EPM)
-
 ---
 
 ## Materials
