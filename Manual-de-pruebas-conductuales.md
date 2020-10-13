@@ -28,21 +28,21 @@ Nota: Siempre limpiar las cajas de PP antes y después de cada sesión
 
 ## Sessions
 
-** 1 Pre-test.** Sesión de 10 minutos 
+**1 Pre-test.** Sesión de 10 minutos 
 > Se coloca la rata en el compartimento gris, 10 segudos después, se levantan las puertas  que dan acceso a los dos compartimentos,   permitiendole la explocación a la rata. Grabar la 1. sesión y realizar el conteo de tiempo en cada compartimento.
 
 
-** 2 Condicionamiento.** Sesión de estímulo no condicionado de 30 minutos
+**2 Condicionamiento.** Sesión de estímulo no condicionado de 30 minutos
 > Se coloca la rata en el compartimento negro, en donde se encuentra el estímulo nocondicionado. No es necesario grabar la sesión. Este procedimiento se repite en la sesión 4 y 6.
 
-** 3 Condicionamiento.** Sesión de estímulo condicionado de 30 minutos1.
+**3 Condicionamiento.** Sesión de estímulo condicionado de 30 minutos1.
 >  Se coloca la rata en el compartimento blanco, en donde se encuentra el estímulo condicionado (EtOH al 20 %). No es necesario grabar la sesión. Este procedimiento se  repite en la sesión 5 y 7.
 
-** 4 Condicionamiento.** Sesión de estímulo no condicionado de 30 minutos
-** 5 Condicionamiento.** Sesión de estímulo condicionado de 30 minutos
-** 6 Condicionamiento.** Sesión de estímulo no condicionado de 30 minutos
-** 7 Condicionamiento.** Sesión de estímulo condicionado de 30 minutos
-** 8 Prueba. **Sesión de 10 minutos
+**4 Condicionamiento.** Sesión de estímulo no condicionado de 30 minutos
+**5 Condicionamiento.** Sesión de estímulo condicionado de 30 minutos
+**6 Condicionamiento.** Sesión de estímulo no condicionado de 30 minutos
+**7 Condicionamiento.** Sesión de estímulo condicionado de 30 minutos
+**8 Prueba. **Sesión de 10 minutos
 > Colocar la rata en el compartimento gris, 10 segudos después, se levantan las puertas que dan acceso a los dos compartimentos. Grabar la preferencia condicionada de la sesión, posteriormente realizar el conteo de tiempo en cada compartimento
 
 ### References
