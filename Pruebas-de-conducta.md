@@ -1,5 +1,7 @@
 #  Conditioned place preference (CPP)
 
+---
+
 ## Materiales
 
 Cajas de preferencia
