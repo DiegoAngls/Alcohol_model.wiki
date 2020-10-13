@@ -78,6 +78,14 @@ Tzschentke, T. M. (2007). Measuring reward with the conditioned place preference
 
 **Nota:** Siempre limpiar las cajas de PP antes y después de cada sesión
 
+## Sessions
+
+**1 Test.** Sesión de 5 minutos 
+> Colocar a la rata en el centro del LEC con la cabeza en dirrecicón a uno de los brazos abiertos. Permitir que la rata exploré y grabar la sesión.
+
+
+
+
 ### References
 
 Walf, A. A., & Frye, C. A. (2007). The use of the elevated plus maze as an assay of anxiety-related behavior in rodents. Nature protocols, 2(2), 322–328. https://doi.org/10.1038/nprot.2007.44
