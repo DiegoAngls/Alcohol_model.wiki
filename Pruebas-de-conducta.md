@@ -1,6 +1,7 @@
 #  Conditioned place preference (CPP)
 
 ## Materiales
+
 Cajas de preferencia
 Piso rugoso
 Cámara
