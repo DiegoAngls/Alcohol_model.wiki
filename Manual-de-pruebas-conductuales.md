@@ -54,6 +54,7 @@
 Pati, D., Pina, M. M., & Kash, T. L. (2019). Ethanol-induced conditioned place preference and aversion differentially alter plasticity in the bed nucleus of stria terminalis. Neuropsychopharmacology. https://doi.org/10.1038/s41386-019-0349-0
 
 Tzschentke, T. M. (2007). Measuring reward with the conditioned place preference (CPP) paradigm: Update of the last decade. Addiction Biology. https://doi.org/10.1111/j.1369-1600.2007.00070.x
+
 ---
 
 
