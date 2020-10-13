@@ -46,7 +46,7 @@
 
 **7 Condicionamiento.** Sesión de estímulo condicionado de 30 minutos
 
-**8 Prueba.**Sesión de 10 minutos
+**8 Prueba.** Sesión de 10 minutos
 > Colocar la rata en el compartimento gris, 10 segudos después, se levantan las puertas que dan acceso a los dos compartimentos. Grabar la preferencia condicionada de la sesión, posteriormente realizar el conteo de tiempo en cada compartimento
 
 ### References
