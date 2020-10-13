@@ -28,8 +28,9 @@ Nota: Siempre limpiar las cajas de PP antes y después de cada sesión
 
 ## Sessions
 
-1. *Pre-test.* Sesión de 10 minutos 
-    Se coloca la rata en el compartimento gris, 10 segudos después, se levantan las puertas
+1. **Pre-test.** Sesión de 10 minutos 
+    
+Se coloca la rata en el compartimento gris, 10 segudos después, se levantan las puertas
 
 1. que dan acceso a los dos compartimentos, permitiendole la explocación a la rata. Grabar la
 1. sesión y realizar el conteo de tiempo en cada compartimento.
