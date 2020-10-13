@@ -15,6 +15,7 @@
 ## Procedimiento
 
 | Pasos | Instrucción | Checklist |
+| --- | --- | --------- |
 | 1 | Limpiar las cajas de PP y la superficie de trabajo con EtOH al 70%. |
 | 2 | Colocar el piso rugoso en el compartimento de no preferencia. |
 | 3 | Colocar la iluminación adecuada en el cuarto de pruebas. |
@@ -24,7 +25,7 @@
 | 7 | En la sesión de estímulo condicionado colocar el bebedero con EtOH al 20% en el compartimento (blanco). |
 
 
-| Header 1 | Header 2 | Header 3 |
+| Pasos | Instrucción | Checklist |
 | --- | --- | --------- |
 | Some data | | Cell 3 |
 | data | Some long data here | more data |
