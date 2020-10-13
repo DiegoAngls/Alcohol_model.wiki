@@ -24,7 +24,7 @@
 | 6 | En la sesión de estímulo no condicionado colocar el bebedero con agua en el compartimento (negro). |
 | 7 | En la sesión de estímulo condicionado colocar el bebedero con EtOH al 20% en el compartimento (blanco). |
  
-Nota: Siempre limpiar las cajas de PP antes y después de cada sesión
+**Nota:** Siempre limpiar las cajas de PP antes y después de cada sesión
 
 ## Sessions
 
@@ -46,7 +46,7 @@ Nota: Siempre limpiar las cajas de PP antes y después de cada sesión
 
 **7 Condicionamiento.** Sesión de estímulo condicionado de 30 minutos
 
-**8 Prueba. **Sesión de 10 minutos
+**8 Prueba.**Sesión de 10 minutos
 > Colocar la rata en el compartimento gris, 10 segudos después, se levantan las puertas que dan acceso a los dos compartimentos. Grabar la preferencia condicionada de la sesión, posteriormente realizar el conteo de tiempo en cada compartimento
 
 ### References
@@ -54,6 +54,33 @@ Nota: Siempre limpiar las cajas de PP antes y después de cada sesión
 Pati, D., Pina, M. M., & Kash, T. L. (2019). Ethanol-induced conditioned place preference and aversion differentially alter plasticity in the bed nucleus of stria terminalis. Neuropsychopharmacology. https://doi.org/10.1038/s41386-019-0349-0
 
 Tzschentke, T. M. (2007). Measuring reward with the conditioned place preference (CPP) paradigm: Update of the last decade. Addiction Biology. https://doi.org/10.1111/j.1369-1600.2007.00070.x
+---
+
+
+#  Elevated plus maze (EPM)
+---
+
+## Materials
+* Laberinto Elevado en Cruz
+* Cámara
+* Lamparas con iluminación roja
+* Sanitas
+* EtOH al 70% (Limpeza)
+
+## Procedimiento
+
+| Pasos | Instrucción | Checklist |
+| --- | --- | --------- |
+| 1 | Limpiar el laberinto y la superficie de trabajo con EtOH al 70%.|
+| 2 | Colocar la iluminación adecuada en el cuarto de pruebas.|
+| 3 | Colocación de la cámara, con vista aérea a todo el laberinto.|
+
+**Nota:** Siempre limpiar las cajas de PP antes y después de cada sesión
+
+### References
+
+Walf, A. A., & Frye, C. A. (2007). The use of the elevated plus maze as an assay of anxiety-related behavior in rodents. Nature protocols, 2(2), 322–328. https://doi.org/10.1038/nprot.2007.44
+
 
 #  Novel Object Recognition (NOR)
 ---
@@ -61,13 +88,3 @@ Tzschentke, T. M. (2007). Measuring reward with the conditioned place preference
 ## Materials
 
 ### References
-
-#  Elevated plus maze (EPM)
----
-
-## Materials
-
-### References
-
-Walf, A. A., & Frye, C. A. (2007). The use of the elevated plus maze as an assay of anxiety-related behavior in rodents. Nature protocols, 2(2), 322–328. https://doi.org/10.1038/nprot.2007.44
-
